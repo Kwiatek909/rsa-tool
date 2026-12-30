@@ -26,7 +26,7 @@ The program uses a hybrid cryptographic approach:
 - Automatic directory management using timestamps (`YYYYMMDD_HHMMSS`).
 
 ## Directory Tree
-
+The program creates directories, so make sure you have a separate folder for working with this script.
 ```
 keys/
 └── <timestamp>/
