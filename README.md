@@ -25,9 +25,25 @@ The program uses a hybrid cryptographic approach:
 - Support for both relative paths (relative to `main.py`) and absolute paths.
 - Automatic directory management using timestamps (`YYYYMMDD_HHMMSS`).
 
+## Directory Tree
+
+```
+keys/
+└── <timestamp>/
+    ├── private_key_<timestamp>.pem
+    └── public_key_<timestamp>.pem
+encrypted/
+└── <timestamp>/
+    └── <original_filename>
+decrypted/
+└── <timestamp>/
+    └── <original_filename>
+```
+
 ## Installation
 1. Ensure you have **Python 3.x** installed.
 2. Install the required dependencies from `requirements.txt`:
+
    ```bash
    pip install -r requirements.txt
    ```
