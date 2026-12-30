@@ -27,6 +27,7 @@ The program uses a hybrid cryptographic approach:
 
 ## Directory Tree
 The program creates directories, so make sure you have a separate folder for working with this script.
+
 ```
 keys/
 └── <timestamp>/
