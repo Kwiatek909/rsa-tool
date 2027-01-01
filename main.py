@@ -5,6 +5,15 @@ from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.backends import default_backend
 from cryptography.fernet import Fernet
 
+ASCII_BANNER = r"""
+  _____   _____           _______ ____   ____  _      
+ |  __ \ / ____|  /\     |__   __/ __ \ / __ \| |     
+ | |__) | (___   /  \       | | | |  | | |  | | |     
+ |  _  / \___ \ / /\ \      | | | |  | | |  | | |     
+ | | \ \ ____) / ____ \     | | | |__| | |__| | |____ 
+ |_|  \_\_____/_/    \_\    |_|  \____/ \____/|______|
+"""
+
 def clean_path(raw_path):
     return raw_path.strip().strip('"').strip("'")
 
@@ -144,7 +153,7 @@ def decryption_menu():
 
 def main_menu():
     while True:
-        print("\n--- RSA TOOL ---\n1. Generate keys\n2. Encrypt\n3. Decrypt\n4. Exit")
+        print(f"\n{ASCII_BANNER}\n1. Generate keys\n2. Encrypt\n3. Decrypt\n4. Exit")
         choice = input("> ")
         if choice == "1":
             priv, pub = generate_rsa_keys()
